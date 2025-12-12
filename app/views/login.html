@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Login</title>
+  </head>
+  <body>
+    <h1>Login</h1>
+
+    <form method="POST" action="/login">
+      <fieldset>
+        <legend>Silakan masukkan akun Anda</legend>
+
+        <p>
+          <label for="username">Username:</label><br />
+          <input
+            type="text"
+            id="username"
+            name="username"
+            autocomplete="username"
+            required
+          />
+        </p>
+
+        <p>
+          <label for="password">Password:</label><br />
+          <input
+            type="password"
+            id="password"
+            name="password"
+            autocomplete="current-password"
+            required
+          />
+        </p>
+
+        <p>
+          <button type="submit">Login</button>
+        </p>
+      </fieldset>
+    </form>
+
+    <p>
+      Belum punya akun?
+      <a href="/register">Daftar di sini</a>
+    </p>
+  </body>
+</html>

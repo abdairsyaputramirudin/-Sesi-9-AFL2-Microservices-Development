@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Register</title>
+  </head>
+  <body>
+    <h1>Register</h1>
+
+    <form method="POST" action="/register">
+      <fieldset>
+        <legend>Buat akun baru</legend>
+
+        <p>
+          <label for="username">Username:</label><br />
+          <input
+            type="text"
+            id="username"
+            name="username"
+            autocomplete="username"
+            required
+          />
+        </p>
+
+        <p>
+          <label for="password">Password:</label><br />
+          <input
+            type="password"
+            id="password"
+            name="password"
+            autocomplete="new-password"
+            required
+          />
+        </p>
+
+        <p>
+          <label for="confirmPassword">Konfirmasi Password:</label><br />
+          <input
+            type="password"
+            id="confirmPassword"
+            name="confirmPassword"
+            autocomplete="new-password"
+            required
+          />
+        </p>
+
+        <p>
+          <button type="submit">Daftar</button>
+        </p>
+      </fieldset>
+    </form>
+
+    <p>
+      Sudah punya akun?
+      <a href="/login">Login di sini</a>
+    </p>
+  </body>
+</html>
